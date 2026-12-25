@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 1rem;
+  background: #000080;
+  color: #000000;
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  line-height: 1.6;
+}
+main {
+  max-width: 40rem;
+  margin: 1rem auto;
+  padding: 1.5rem;
+  background: #c0c0c0;
+  border: 6px outset #ffffff;
+}
+h1 {
+  padding: 0.5rem;
+  background: #000000;
+  color: #ffff00;
+  text-align: center;
+}
+h1, h2 { font-family: "Times New Roman", serif; }
+h2 { color: #800080; }
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
