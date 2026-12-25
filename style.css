@@ -23,3 +23,14 @@ h1, h2 { font-family: "Times New Roman", serif; }
 h2 { color: #800080; }
 a { color: #0000ee; }
 a:visited { color: #551a8b; }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+nav a, nav a:visited {
+  padding: 0.25rem 1.25rem;
+  background: #c0c0c0;
+  color: #000080;
+  border: 4px outset #ffffff;
+}
